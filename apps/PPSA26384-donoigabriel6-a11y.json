@@ -1,0 +1,14 @@
+{
+  "titleid": "PPSA26384",
+  "name": "Roblox",
+  "kind": "app",
+  "category": "emulators",
+  "description": "[PPSA26384] Roblox native android client running on jailbroken PS5's, the APK file is not included.",
+  "license": "GPL-3.0",
+  "author": "GRFN",
+  "version": "1.0.0",
+  "source_repo": "https://github.com/donoigabriel6-a11y/roblox-ps5",
+  "artifact_url": "https://github.com/donoigabriel6-a11y/roblox-ps5/releases/download/v1.0.0/PPSA26384.zip",
+  "sha256": "7946af54545294e28a694d2edf0c6a2e2185c64ecc4fcfcc0d55b37c425e2b7e",
+  "icon_url": "https://raw.githubusercontent.com/donoigabriel6-a11y/roblox-ps5/880121ab2a452a0d834a488ddf256c0cdaed496f/sce_sys/icon0.png"
+}
